@@ -1,0 +1,4 @@
+pyiceberg[sql-sqlite,pyarrow,pyiceberg-core]>=0.9
+duckdb>=1.1
+numpy>=1.26
+pytest>=8.0
